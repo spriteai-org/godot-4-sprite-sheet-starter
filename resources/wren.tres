@@ -1,0 +1,235 @@
+[gd_resource type="SpriteFrames" load_steps=40 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/wren/idle.png" id="Texture_idle"]
+[ext_resource type="Texture2D" path="res://assets/sprites/wren/walk.png" id="Texture_walk"]
+[ext_resource type="Texture2D" path="res://assets/sprites/wren/run.png" id="Texture_run"]
+[ext_resource type="Texture2D" path="res://assets/sprites/wren/jump.png" id="Texture_jump"]
+[ext_resource type="Texture2D" path="res://assets/sprites/wren/attack.png" id="Texture_attack"]
+
+[sub_resource type="AtlasTexture" id="Frame_idle_00"]
+atlas = ExtResource("Texture_idle")
+region = Rect2(0, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_idle_01"]
+atlas = ExtResource("Texture_idle")
+region = Rect2(256, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_idle_02"]
+atlas = ExtResource("Texture_idle")
+region = Rect2(512, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_idle_03"]
+atlas = ExtResource("Texture_idle")
+region = Rect2(768, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_idle_04"]
+atlas = ExtResource("Texture_idle")
+region = Rect2(1024, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_idle_05"]
+atlas = ExtResource("Texture_idle")
+region = Rect2(1280, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_walk_00"]
+atlas = ExtResource("Texture_walk")
+region = Rect2(0, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_walk_01"]
+atlas = ExtResource("Texture_walk")
+region = Rect2(256, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_walk_02"]
+atlas = ExtResource("Texture_walk")
+region = Rect2(512, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_walk_03"]
+atlas = ExtResource("Texture_walk")
+region = Rect2(768, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_walk_04"]
+atlas = ExtResource("Texture_walk")
+region = Rect2(1024, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_walk_05"]
+atlas = ExtResource("Texture_walk")
+region = Rect2(1280, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_walk_06"]
+atlas = ExtResource("Texture_walk")
+region = Rect2(1536, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_walk_07"]
+atlas = ExtResource("Texture_walk")
+region = Rect2(1792, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_run_00"]
+atlas = ExtResource("Texture_run")
+region = Rect2(0, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_run_01"]
+atlas = ExtResource("Texture_run")
+region = Rect2(256, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_run_02"]
+atlas = ExtResource("Texture_run")
+region = Rect2(512, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_run_03"]
+atlas = ExtResource("Texture_run")
+region = Rect2(768, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_run_04"]
+atlas = ExtResource("Texture_run")
+region = Rect2(1024, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_run_05"]
+atlas = ExtResource("Texture_run")
+region = Rect2(1280, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_run_06"]
+atlas = ExtResource("Texture_run")
+region = Rect2(1536, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_run_07"]
+atlas = ExtResource("Texture_run")
+region = Rect2(1792, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_jump_00"]
+atlas = ExtResource("Texture_jump")
+region = Rect2(0, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_jump_01"]
+atlas = ExtResource("Texture_jump")
+region = Rect2(256, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_jump_02"]
+atlas = ExtResource("Texture_jump")
+region = Rect2(512, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_jump_03"]
+atlas = ExtResource("Texture_jump")
+region = Rect2(768, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_jump_04"]
+atlas = ExtResource("Texture_jump")
+region = Rect2(1024, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_jump_05"]
+atlas = ExtResource("Texture_jump")
+region = Rect2(1280, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_attack_00"]
+atlas = ExtResource("Texture_attack")
+region = Rect2(0, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_attack_01"]
+atlas = ExtResource("Texture_attack")
+region = Rect2(256, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_attack_02"]
+atlas = ExtResource("Texture_attack")
+region = Rect2(512, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_attack_03"]
+atlas = ExtResource("Texture_attack")
+region = Rect2(768, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_attack_04"]
+atlas = ExtResource("Texture_attack")
+region = Rect2(1024, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_attack_05"]
+atlas = ExtResource("Texture_attack")
+region = Rect2(1280, 0, 256, 256)
+filter_clip = true
+
+[resource]
+animations = [
+{"frames": [
+{"duration": 1, "texture": SubResource("Frame_idle_00")},
+{"duration": 1, "texture": SubResource("Frame_idle_01")},
+{"duration": 1, "texture": SubResource("Frame_idle_02")},
+{"duration": 1, "texture": SubResource("Frame_idle_03")},
+{"duration": 1, "texture": SubResource("Frame_idle_04")},
+{"duration": 1, "texture": SubResource("Frame_idle_05")}],
+"loop": true,
+"name": &"idle",
+"speed": 7.142857143},
+{"frames": [
+{"duration": 1, "texture": SubResource("Frame_walk_00")},
+{"duration": 1, "texture": SubResource("Frame_walk_01")},
+{"duration": 1, "texture": SubResource("Frame_walk_02")},
+{"duration": 1, "texture": SubResource("Frame_walk_03")},
+{"duration": 1, "texture": SubResource("Frame_walk_04")},
+{"duration": 1, "texture": SubResource("Frame_walk_05")},
+{"duration": 1, "texture": SubResource("Frame_walk_06")},
+{"duration": 1, "texture": SubResource("Frame_walk_07")}],
+"loop": true,
+"name": &"walk",
+"speed": 10},
+{"frames": [
+{"duration": 1, "texture": SubResource("Frame_run_00")},
+{"duration": 1, "texture": SubResource("Frame_run_01")},
+{"duration": 1, "texture": SubResource("Frame_run_02")},
+{"duration": 1, "texture": SubResource("Frame_run_03")},
+{"duration": 1, "texture": SubResource("Frame_run_04")},
+{"duration": 1, "texture": SubResource("Frame_run_05")},
+{"duration": 1, "texture": SubResource("Frame_run_06")},
+{"duration": 1, "texture": SubResource("Frame_run_07")}],
+"loop": true,
+"name": &"run",
+"speed": 12.5},
+{"frames": [
+{"duration": 1, "texture": SubResource("Frame_jump_00")},
+{"duration": 1, "texture": SubResource("Frame_jump_01")},
+{"duration": 1, "texture": SubResource("Frame_jump_02")},
+{"duration": 1, "texture": SubResource("Frame_jump_03")},
+{"duration": 1, "texture": SubResource("Frame_jump_04")},
+{"duration": 1, "texture": SubResource("Frame_jump_05")}],
+"loop": false,
+"name": &"jump",
+"speed": 10},
+{"frames": [
+{"duration": 1, "texture": SubResource("Frame_attack_00")},
+{"duration": 1, "texture": SubResource("Frame_attack_01")},
+{"duration": 1, "texture": SubResource("Frame_attack_02")},
+{"duration": 1, "texture": SubResource("Frame_attack_03")},
+{"duration": 1, "texture": SubResource("Frame_attack_04")},
+{"duration": 1, "texture": SubResource("Frame_attack_05")}],
+"loop": false,
+"name": &"attack",
+"speed": 11.11111111}
+]

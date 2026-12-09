@@ -1,0 +1,47 @@
+[gd_resource type="SpriteFrames" load_steps=8 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/slime/hop.png" id="Texture_hop"]
+
+[sub_resource type="AtlasTexture" id="Frame_hop_00"]
+atlas = ExtResource("Texture_hop")
+region = Rect2(0, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_hop_01"]
+atlas = ExtResource("Texture_hop")
+region = Rect2(256, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_hop_02"]
+atlas = ExtResource("Texture_hop")
+region = Rect2(512, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_hop_03"]
+atlas = ExtResource("Texture_hop")
+region = Rect2(768, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_hop_04"]
+atlas = ExtResource("Texture_hop")
+region = Rect2(1024, 0, 256, 256)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame_hop_05"]
+atlas = ExtResource("Texture_hop")
+region = Rect2(1280, 0, 256, 256)
+filter_clip = true
+
+[resource]
+animations = [
+{"frames": [
+{"duration": 1, "texture": SubResource("Frame_hop_00")},
+{"duration": 1, "texture": SubResource("Frame_hop_01")},
+{"duration": 1, "texture": SubResource("Frame_hop_02")},
+{"duration": 1, "texture": SubResource("Frame_hop_03")},
+{"duration": 1, "texture": SubResource("Frame_hop_04")},
+{"duration": 1, "texture": SubResource("Frame_hop_05")}],
+"loop": true,
+"name": &"hop",
+"speed": 10}
+]

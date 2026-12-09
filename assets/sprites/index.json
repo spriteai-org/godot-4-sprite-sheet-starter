@@ -1,0 +1,84 @@
+[
+  {
+    "id": "pixel-wren",
+    "name": "Pixel Wren",
+    "style": "Pixel art",
+    "moves": [
+      {
+        "move": "walk",
+        "frames": 8,
+        "cell": 48,
+        "ms": 100
+      },
+      {
+        "move": "run",
+        "frames": 6,
+        "cell": 32,
+        "ms": 80
+      }
+    ]
+  },
+  {
+    "id": "wren",
+    "name": "Wren",
+    "style": "Illustrated",
+    "moves": [
+      {
+        "move": "idle",
+        "frames": 6,
+        "cell": 256,
+        "ms": 140
+      },
+      {
+        "move": "walk",
+        "frames": 8,
+        "cell": 256,
+        "ms": 100
+      },
+      {
+        "move": "run",
+        "frames": 8,
+        "cell": 256,
+        "ms": 80
+      },
+      {
+        "move": "jump",
+        "frames": 6,
+        "cell": 256,
+        "ms": 100
+      },
+      {
+        "move": "attack",
+        "frames": 6,
+        "cell": 256,
+        "ms": 90
+      }
+    ]
+  },
+  {
+    "id": "slime",
+    "name": "Slime",
+    "style": "Illustrated",
+    "moves": [
+      {
+        "move": "hop",
+        "frames": 6,
+        "cell": 256,
+        "ms": 100
+      }
+    ]
+  },
+  {
+    "id": "goblin",
+    "name": "Goblin",
+    "style": "Illustrated",
+    "moves": [
+      {
+        "move": "walk",
+        "frames": 6,
+        "cell": 256,
+        "ms": 110
+      }
+    ]
+  }
+]
