@@ -19,9 +19,11 @@ Run a **Godot 4.3+** `AnimatedSprite2D` demo with ready-to-use `SpriteFrames` re
 
 ## Quick Start in Godot 4
 
-1. Clone this repository or [download the project ZIP with the current licenses](https://github.com/spriteai-org/godot-4-sprite-sheet-starter/archive/refs/heads/main.zip).
+1. [Download the v1.0.1 project ZIP](https://github.com/spriteai-org/godot-4-sprite-sheet-starter/releases/download/v1.0.1/godot-4-sprite-sheet-starter-v1.0.1.zip) and extract it, or clone this repository.
 2. Open **Godot 4.3+** → **Import** → select `project.godot`.
 3. Press **F5** to launch `scenes/demo.tscn` and cycle through characters and animations.
+
+> The v1.0.0 ZIP is kept for historical reference only. Use v1.0.1 for the current CC0 sprite licenses.
 
 ---
 
