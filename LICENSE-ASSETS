@@ -1,8 +1,15 @@
-Sprite sheets, individual frames, atlas data, and the autotile guide
+SpriteAI.io starter packs in assets/sprites/
+Pixel Wren, Wren, Slime and Goblin
+
+CC0 1.0 Public Domain (zero attribution)
+The dedication covers the sprite sheets, individual PNG frames and JSON
+timing data. Each pack includes the official CC0 notice in LICENSE.txt.
+Source: https://spriteai.io/free-sprite-sheets
+Legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Autotile guide (docs/godot-4-autotile-47-blob-vs-16-dual-grid.md)
 Copyright (c) 2026 SpriteAI.io
 
 Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
 License: https://creativecommons.org/licenses/by/4.0/
-Source: https://spriteai.io/free-sprite-sheets
-
-Art: SpriteAI.io, CC BY 4.0
+Attribution: SpriteAI.io

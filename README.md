@@ -1,8 +1,6 @@
-# Godot 4 Sprite Sheet Starter (+ CC BY 4.0 Packs & 47-vs-16 Autotile Guide)
+# Godot 4 Sprite Sheet Starter with CC0 Packs and Autotile Guide
 
-A runnable **Godot 4 (`4.3+`)** `AnimatedSprite2D` starter project bundled with free **CC BY 4.0** pixel art and illustrated character sprite packs, crisp nearest-neighbor pixel configuration, ready-to-use `SpriteFrames` (`.tres`) resources, and a standalone **Godot 4 47-tile blob vs 16-tile dual-grid autotile** engineering reference.
-
-Created by **[SpriteAI.io](https://spriteai.io/free-sprite-sheets)** (independent from `sprite-ai.art` and `spriteai.art`).
+Run a **Godot 4.3+** `AnimatedSprite2D` demo with ready-to-use `SpriteFrames` resources and nearest-neighbor filtering. The four [SpriteAI.io starter packs](https://spriteai.io/free-sprite-sheets) included here are **CC0 1.0 Public Domain (zero attribution)**. You can modify the sprites and ship them in commercial games.
 
 ---
 
@@ -10,9 +8,9 @@ Created by **[SpriteAI.io](https://spriteai.io/free-sprite-sheets)** (independen
 
 | Path | Contents | License |
 | --- | --- | --- |
-| `assets/sprites/pixel-wren/` | True pixel art character sheets (`walk` 8 frames @ `48×48`, `run` 6 frames @ `32×32`) | CC BY 4.0 |
-| `assets/sprites/wren/` | Illustrated multi-motion hero (`idle`, `walk`, `run`, `jump`, `attack` @ `256×256`) | CC BY 4.0 |
-| `assets/sprites/slime/` & `goblin/` | Enemy animation loops (`slime` hop 6 frames, `goblin` walk) | CC BY 4.0 |
+| `assets/sprites/pixel-wren/` | True pixel art character sheets (`walk` 8 frames @ `48×48`, `run` 6 frames @ `32×32`) | CC0 1.0 |
+| `assets/sprites/wren/` | Illustrated multi-motion hero (`idle`, `walk`, `run`, `jump`, `attack` @ `256×256`) | CC0 1.0 |
+| `assets/sprites/slime/` & `assets/sprites/goblin/` | Enemy animation loops (`slime` hop 6 frames, `goblin` walk) | CC0 1.0 |
 | `resources/*.tres` | Pre-built Godot 4 `SpriteFrames` resources with animation names, FPS, and loop flags | MIT |
 | `scenes/demo.tscn` & `scripts/character_demo.gd` | Playable scene to switch characters and motions live with keyboard controls | MIT |
 | [`docs/godot-4-autotile-47-blob-vs-16-dual-grid.md`](docs/godot-4-autotile-47-blob-vs-16-dual-grid.md) | Godot 4 `TileMapLayer` / `TileSet` autotiling comparison: 47-tile blob bitmasks vs 16-tile dual-grid | CC BY 4.0 |
@@ -21,7 +19,7 @@ Created by **[SpriteAI.io](https://spriteai.io/free-sprite-sheets)** (independen
 
 ## Quick Start in Godot 4
 
-1. Clone this repository or download the ZIP from [Releases](https://github.com/spriteai-org/godot-4-sprite-sheet-starter/releases/latest).
+1. Clone this repository or [download the project ZIP with the current licenses](https://github.com/spriteai-org/godot-4-sprite-sheet-starter/archive/refs/heads/main.zip).
 2. Open **Godot 4.3+** → **Import** → select `project.godot`.
 3. Press **F5** to launch `scenes/demo.tscn` and cycle through characters and animations.
 
@@ -53,8 +51,9 @@ Read our standalone reference in [`docs/godot-4-autotile-47-blob-vs-16-dual-grid
 
 ## FAQ
 
-**Can I use the bundled CC BY 4.0 sprite sheets in commercial Godot 4 games?**  
-Yes. All sample art in `assets/sprites/` is **CC BY 4.0** (attribution to SpriteAI.io), and all project code / `.tres` / `.tscn` files are **MIT**. For SpriteAI.io web-generated asset licensing details, see [spriteai.io/terms](https://spriteai.io/terms).
+**Can I use the bundled sprite sheets in commercial Godot 4 games?**
+
+Yes. The sprite sheets, individual frames and JSON timing data in `assets/sprites/` are free to use without attribution. Each pack includes a `LICENSE.txt`. The [autotile guide remains CC BY 4.0](LICENSE-ASSETS), and project code, `.tres` and `.tscn` files remain [MIT](LICENSE-CODE). See the [SpriteAI.io terms](https://spriteai.io/terms) for assets you generate yourself.
 
 **How do I export Godot 4 `.tres` `SpriteFrames` from my own PNG sprite sheets?**  
 Use our free browser slicer at [spriteai.io/sprite-sheet-slicer](https://spriteai.io/sprite-sheet-slicer) or our open-source offline [Chrome Sprite Sheet Inspector](https://github.com/spriteai-org/sprite-sheet-inspector) to slice and export `.tres` locally.
